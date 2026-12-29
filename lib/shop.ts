@@ -7,7 +7,7 @@ export type Hours = { open: string; close: string } | null;
 
 export const shop = {
   name: "The Corner Chair",
-  tagline: "Men's barbershop",
+  tagline: "Mawaad barbershop",
   phone: "", // shown when it is too late to cancel online, for example "01 234 567"
   timeZone: "Asia/Beirut",
   currency: "$",
